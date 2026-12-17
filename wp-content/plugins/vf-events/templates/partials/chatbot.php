@@ -391,7 +391,7 @@ if (!empty($chatbot_other_location)) {
         close: assetBase + "/vf-chatbot--icon-close.svg"
       },
       api: {
-        chat_endpoint: "https://8jtt848211.execute-api.eu-west-2.amazonaws.com/message",
+        chat_endpoint: "https://tem2cno0ec.execute-api.eu-central-1.amazonaws.com/prod/message",
         feedback_endpoint: false,
         qa_data_url: qaDataUrl,
         headers: {
