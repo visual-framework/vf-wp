@@ -2020,10 +2020,10 @@
   resolved "https://registry.yarnpkg.com/@visual-framework/embl-grid/-/embl-grid-2.2.0.tgz#5f10e1047cb030cfa971ecc7178f0fed501130ed"
   integrity sha512-4YkavjzuKBdnL4tkno2w7Ir2VCMx87xXY4d1zlh0aF4bRWN1bqv5r+0YjnXKIsENEftrWM3uDh7NEU4hMyTM9Q==
 
-"@visual-framework/embl-logo@1.2.0":
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/@visual-framework/embl-logo/-/embl-logo-1.2.0.tgz#9d2f4385996844119478d63540dd7a2b53450a3f"
-  integrity sha512-hyb83m0OxTsZgLsotNQcF2fXPTV6FLwBWNufaAFByPfqBH6XKG73cC6v70IttTDbMIakAZu1jHZ/wwCsIr/u0A==
+"@visual-framework/embl-logo@1.2.1":
+  version "1.2.1"
+  resolved "https://registry.yarnpkg.com/@visual-framework/embl-logo/-/embl-logo-1.2.1.tgz#b4e8f24c7e14ee8180c370726a840f7b76fd8024"
+  integrity sha512-8oo7VrAXEYLXPTFnZWzeVBi5iXVjtykS1e1vkV/OMJy0gJzSny1atxmpv8oxQ5T5tYZdhyZewrAZVTqaalc6xA==
 
 "@visual-framework/embl-notifications@1.2.5":
   version "1.2.5"
@@ -2052,10 +2052,10 @@
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-article-meta-information/-/vf-article-meta-information-1.1.3.tgz#5e0ec4436105687c9dabe37e6911a38b27fa1051"
   integrity sha512-KNosPxPItig4g1le0dThetC0+XE4DBPwXAf+32yhH8dy8Md5/hcRiRlYB3PgkoWt/Zzu4rVlCvwKSuUeE2LRfA==
 
-"@visual-framework/vf-back-to-top@^1.0.9":
-  version "1.0.9"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-back-to-top/-/vf-back-to-top-1.0.9.tgz#9deba36324dd8a8fdc3dc77644edf0e544f84221"
-  integrity sha512-6ahjoDW/Qd6D3bsmEi0L3Pd/XRqrM4jlJKUtfaldYu09PPIoIHFdIis3i4gLfvpfqEmjpWi2BJurrcDrYo3uiA==
+"@visual-framework/vf-back-to-top@^1.0.11":
+  version "1.0.11"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-back-to-top/-/vf-back-to-top-1.0.11.tgz#5cf56f4b7af87fab9f64ef8b617f41e5d58bc930"
+  integrity sha512-lVEnmBKCQtJlBuom0cm1oQkuDZcK5Fkb0WOckC2q5fubzKWK9ioSrbocLKm/Boa3vnuCc/VbYqGSoIudgFQk5A==
 
 "@visual-framework/vf-badge@^3.0.5":
   version "3.0.5"
@@ -2066,10 +2066,10 @@
     "@visual-framework/vf-stack" "^3.0.1"
     "@visual-framework/vf-u-fullbleed" "^1.2.3"
 
-"@visual-framework/vf-banner@2.0.6":
-  version "2.0.6"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-banner/-/vf-banner-2.0.6.tgz#6d95650fba1103cf13d0ffe669a3746f9887fe5c"
-  integrity sha512-Sy6kFdd2wA1op7xm4Mjspc3D3ZsT1MebRP2EaGLjJFwlNcxY77AdVYCTeEVWKXTN4QXM+1in6GEPebpyWylE5g==
+"@visual-framework/vf-banner@2.0.7":
+  version "2.0.7"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-banner/-/vf-banner-2.0.7.tgz#d898e713e6fd527ebda2914afacc169185feeda6"
+  integrity sha512-3ALO70wORBNE38FSoqspDtOjXn+rkbM1Ttf1ZO2gSKGQJiJ5ymDOakzdVE5I51AC8LDCj55vK3xiDBuu6BezxA==
   dependencies:
     "@visual-framework/vf-box" "^2.4.0"
     "@visual-framework/vf-button" "3.0.2"
@@ -2077,12 +2077,12 @@
     "@visual-framework/vf-stack" "^3.0.1"
     "@visual-framework/vf-u-fullbleed" "^1.2.3"
 
-"@visual-framework/vf-blockquote@^1.2.14":
-  version "1.2.14"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-blockquote/-/vf-blockquote-1.2.14.tgz#2c5a01fbe3a8437004e3ee903497fac3117f94eb"
-  integrity sha512-nq40xOHTQG/63AmozbDdy42kXsIIfz6qmc5ySkeunXOmHgTS3Y7Z5koynV8jzQ9qrVyZ2jBrSWeuEhzl7cmabQ==
+"@visual-framework/vf-blockquote@^1.2.15":
+  version "1.2.15"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-blockquote/-/vf-blockquote-1.2.15.tgz#c27451bfd32047f90e38d88f4d0b69cabe88e3b3"
+  integrity sha512-wpmFkB9cLaRZ8xGVmFPdbBm/I7a2kFZMBu446aadcaDEwdolq5c0DtwVeNocxO0xzeVjJTXDw6mTBygU+1j7gg==
   dependencies:
-    "@visual-framework/vf-profile" "^1.4.1"
+    "@visual-framework/vf-profile" "^1.4.2"
     "@visual-framework/vf-text" "^1.1.1"
 
 "@visual-framework/vf-body@1.2.0":
@@ -2105,20 +2105,25 @@
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-button/-/vf-button-3.0.2.tgz#11bd9a65ee4909cc28d48531f7f2e0ef892c0578"
   integrity sha512-IULZ42+4avu9R9Gnf9bN+w46joPXa4ntzVzRzVgGg5Xuzd9RJKiDQTIjnTuOjsbChsWC0TtMYac5vgZSkCc3pA==
 
-"@visual-framework/vf-button@3.0.5", "@visual-framework/vf-button@^3.0.5":
+"@visual-framework/vf-button@3.0.5":
   version "3.0.5"
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-button/-/vf-button-3.0.5.tgz#12577d7fff3b58d0ef05d3c230375d48cce78ca7"
   integrity sha512-kyL2RXeAMAh3gaS49IrZfMtKQPLnExeT8InsMFVYDDE2LXL6SBLiBdZJEZdTPpB6nqwXpgftblPJQ2FmTlZrpQ==
+
+"@visual-framework/vf-button@^3.0.6":
+  version "3.0.6"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-button/-/vf-button-3.0.6.tgz#18cee64edaba101a538ed3f69e202c0f49a26da5"
+  integrity sha512-/++zaksKylZLUoW78rJL/LGg9n5aikRQC++vfkJiEmQ82n9qCSwsPMDjmVJrIBE+9RCLKiRDyoZDgV6SH6UUgA==
 
 "@visual-framework/vf-card-container@3.2.4":
   version "3.2.4"
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-card-container/-/vf-card-container-3.2.4.tgz#ff992ea62dc90544668f2fc17e618d785eb30582"
   integrity sha512-uogSkxFeep6NTT0FRJ0iszf6/nMQxAbqyMfulJlJrELH/NwDEZ0kZ+6Vo8twY9ge92r17s8mQpEmhVJra1P7Lw==
 
-"@visual-framework/vf-card@2.7.3":
-  version "2.7.3"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-card/-/vf-card-2.7.3.tgz#7ec97c5479613a331de3c640b71286e29e5782e0"
-  integrity sha512-cce8zK1xLXhZjyOrMXuOnigFE/88m3K1XIOadmb/zYDgw/ac84EiSlJUK2/iR+g0AV2X/lcA9GUoCJS70lymJw==
+"@visual-framework/vf-card@2.7.4":
+  version "2.7.4"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-card/-/vf-card-2.7.4.tgz#d09cf5c51aa2c56aafc061e40ce8a05167a500c0"
+  integrity sha512-YjOUutyZ4ZO7pHwoz4/xD+5AXfieKZP5sO9lzl53ixvdjKUNCTB3gjUKGMcOj/ST9NQ0X+H3ElRr7X5U9o+Jhw==
 
 "@visual-framework/vf-chatbot-action-prompt@^1.0.0-beta.3":
   version "1.0.0-beta.3"
@@ -2223,27 +2228,27 @@
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-config/-/vf-config-1.0.1.tgz#d11bdd1a9eae73e49fedfe3e2e8fd8d34c748684"
   integrity sha512-ZlHMvVGmGxSmgCCcZ59PdaPdif0cZyX99T2LYtjodwvu52Vhri/JxrAFsT46NSVl1bKYyJI+tEXAXBFLBwpt7A==
 
-"@visual-framework/vf-content@1.6.21":
-  version "1.6.21"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-content/-/vf-content-1.6.21.tgz#cb85812d0298177630e7812698bf4b5152055289"
-  integrity sha512-SUOXoaaxRU16YV4U1vI2iTijp5FNWbe50eCTMMijEHuJi2UBuJh5VOSagsom3SA6ShT607QStAULgYSncwcyFQ==
+"@visual-framework/vf-content@1.6.22":
+  version "1.6.22"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-content/-/vf-content-1.6.22.tgz#df42a883075ae00de9a7a13782b9b1d241518b8c"
+  integrity sha512-kJXa+deeHL4oRSt/yDSRyNe521uWIiSJlQUnFVFwQ9QxBwBcO6fEOPS5lb3fnOvrH0pPE90RcVEQl//vJGaSAA==
   dependencies:
     "@visual-framework/vf-badge" "^3.0.5"
-    "@visual-framework/vf-blockquote" "^1.2.14"
+    "@visual-framework/vf-blockquote" "^1.2.15"
     "@visual-framework/vf-box" "^2.4.0"
-    "@visual-framework/vf-button" "^3.0.5"
+    "@visual-framework/vf-button" "^3.0.6"
     "@visual-framework/vf-divider" "^2.0.1"
     "@visual-framework/vf-figure" "^2.0.2"
     "@visual-framework/vf-form" "^2.0.3"
     "@visual-framework/vf-heading" "^1.1.1"
     "@visual-framework/vf-link" "^2.0.2"
-    "@visual-framework/vf-list" "^1.1.2"
+    "@visual-framework/vf-list" "^1.1.3"
     "@visual-framework/vf-text" "^1.1.1"
 
-"@visual-framework/vf-core@2.2.52":
-  version "2.2.52"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-core/-/vf-core-2.2.52.tgz#4180ba5a7c95aaac2afa7d10279ab1b7bc365bc6"
-  integrity sha512-mJhCegiGmleEb7rUoqJafIJf6hFxnaescBVqQiPGgm+jmCTobK06HplQv2NmCF60lH80sjZxrKZJK4G6NCpg1g==
+"@visual-framework/vf-core@2.2.55":
+  version "2.2.55"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-core/-/vf-core-2.2.55.tgz#b1f4a196efa3eb25f40d01e1520887b4f4c26ca3"
+  integrity sha512-T0hc878LkEjPcBHbawjCYMd1nEN3yNSP7uBvKch6t9akhI0dfUKC/tD8G41KwkTrEQER2USWS1ViNXgpXfj02g==
   dependencies:
     "@visual-framework/vf-component-generator" "^1.1.8"
     "@visual-framework/vf-component-initialization" "^1.1.13"
@@ -2256,16 +2261,17 @@
     gulp "^5.0.0"
     highlight.js "^11.0.0"
     marked "14.1.4"
+    sass "1.85.0"
 
 "@visual-framework/vf-design-tokens@3.6.5":
   version "3.6.5"
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-design-tokens/-/vf-design-tokens-3.6.5.tgz#0464c4da5be9d76c10132b3f514150148b75b594"
   integrity sha512-wQPsITRwr1uW/H59shBuFhPkKpLD6R7F/satVBHgaWMBSSYcTFk4dkU1bJ4fHaXsGPwdM/TBUeIF4sm2Nl6dcw==
 
-"@visual-framework/vf-details@1.2.1":
-  version "1.2.1"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-details/-/vf-details-1.2.1.tgz#8c5204c1ccb920ac9ea065c54879f1b04c173824"
-  integrity sha512-HaCQ87BQzPeB/6LfwT0THLBUghvRYRGFqEnOb+wGYbFmaylMQ8bIT+KEjxJAC1qk72knJrqNWqYG2c2rEh7Fsw==
+"@visual-framework/vf-details@1.2.3":
+  version "1.2.3"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-details/-/vf-details-1.2.3.tgz#5357dfa3e05d899c50812abf5132f2b7359a2172"
+  integrity sha512-EcGold086Rbu17xo7dpse8xYOKrSfN9sWjdQ4Qrltjr0zZi0EUdU/FqqHDnWevK5e0hd2zfB6MSe/MUW55gKjQ==
 
 "@visual-framework/vf-discussion@1.0.2":
   version "1.0.2"
@@ -2407,10 +2413,10 @@
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-heading/-/vf-heading-1.1.1.tgz#5865125af14102d251d5af3abca75de3042e710a"
   integrity sha512-mtjuJ/hmyBbpKhvV2T3yF43h/RiDMUVWn17lHIe9JCVbFp4oTrm0D4tfOsKk1/SIkg8CC4jh+lgCjFtkGcPSzg==
 
-"@visual-framework/vf-hero@4.0.7":
-  version "4.0.7"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-hero/-/vf-hero-4.0.7.tgz#832321fa14d454c87111893809ea1b38d5db4b7d"
-  integrity sha512-rlsAUCF0Nh00DGbEtkZJg28bYS8PzvRgZZ+SYXjxXwhSncBuMXm+EyMr/G5nt/aupamRcetoVHZo36a1lujBjg==
+"@visual-framework/vf-hero@4.0.9":
+  version "4.0.9"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-hero/-/vf-hero-4.0.9.tgz#66e883e076e41d2a3a6e956f606013a666b139f7"
+  integrity sha512-cSPOZWGmkFvl9+Fi6ECZx4B/SQzsIqGQXTDh0nJvtnh6MfL5HdxTZ0Bt4xe8P+IWLrzXgdtO14iwASbCY1AbXA==
   dependencies:
     "@visual-framework/vf-box" "^2.4.0"
     "@visual-framework/vf-stack" "^3.0.1"
@@ -2436,20 +2442,20 @@
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-link/-/vf-link-2.0.2.tgz#c639e66ddc213e6ee3d2aec7cf2dd9da57a4789b"
   integrity sha512-1YZVzHowL4McsCod7HaolTw7BAZO3hU5z5d2c7U2ojbJGcgvk+0DgeCeShhfO+g0xgLua5BekRmtMXg5J66Vew==
 
-"@visual-framework/vf-list@^1.1.2":
-  version "1.1.2"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-list/-/vf-list-1.1.2.tgz#cbff05e30532d55522ed7a1234278712180b60c7"
-  integrity sha512-Fq39MqHFeLX1FftwOKaoPUfBxH986hRCcyANeQUzbsLQTAnUzoJGBrcd+NxxjVVu2Fo+4iPtFhDeWyJcou3o2w==
+"@visual-framework/vf-list@^1.1.3":
+  version "1.1.3"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-list/-/vf-list-1.1.3.tgz#b9a38fdf4a12fd87ede3a36636d1781aaa472af9"
+  integrity sha512-jtOyg+JLK85UbvyO1ZgJHGSXDo6qhKTB8RORh05ro6RsuzKT99tc6eGK27BSWZbzZhPo3uPwtwPunkrFriz9gg==
 
 "@visual-framework/vf-location-nearest@1.0.3":
   version "1.0.3"
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-location-nearest/-/vf-location-nearest-1.0.3.tgz#bbd88f2fbcf8a50b8c80b5083c9d09a9ca038b31"
   integrity sha512-syOShmG5hOuaE869KERWULgNF5QcVK3lY4RggbF9NYizjiBKx8CYFL+Kb7zoEcxmOLM4IpOJIDvPFl1jQKX7xw==
 
-"@visual-framework/vf-masthead@3.0.1":
-  version "3.0.1"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-masthead/-/vf-masthead-3.0.1.tgz#1f1afa31ae1a909613bd137563da96423afd294f"
-  integrity sha512-6/MXdZaY6SvHyfLt5J2PKJN9hpq3b1cu8UJlCxl/SMT+N2iDaxvi5Vji2be55wP8a4LbUT78S58S+CP9E/OUWQ==
+"@visual-framework/vf-masthead@3.0.2":
+  version "3.0.2"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-masthead/-/vf-masthead-3.0.2.tgz#1da09a74817ff08ff35407f88a2b765e5dd1b4fb"
+  integrity sha512-6/VXBK4Y/WYuI4cZ9OHkPMru1jGxX3iF3lcZSGRlwKVAXrrLWAE1Ml8hn6IHchhjRMlZp2twRMFnteMo/gN5cg==
 
 "@visual-framework/vf-mega-menu@^1.0.2":
   version "1.0.2"
@@ -2476,15 +2482,15 @@
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-page-header/-/vf-page-header-1.1.2.tgz#27ed45ba8bc768d86b6406fb99d8168e94736183"
   integrity sha512-qdnNZ+cK2BW9H5JL+pLmeaRO3YMP/eeLyHOqzgdVSNyDvVD9hl4l3BfeybQmrFjQfM0sNtJC1aZu/VfqKSLFHg==
 
-"@visual-framework/vf-pagination@1.1.3":
-  version "1.1.3"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-pagination/-/vf-pagination-1.1.3.tgz#1a61d00acdf5f353b343ad7f1387d55198e19bbd"
-  integrity sha512-IvqnKBtFrNZayqfLAas5yWC4PlJImqrFK1ggYFxzL9VicRQjxX8+w5mpKm9hUjhQgj5OzO/rGXQnMbDacC1GdA==
+"@visual-framework/vf-pagination@1.1.4":
+  version "1.1.4"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-pagination/-/vf-pagination-1.1.4.tgz#9a955acdf76a9823490475f5ffbcc4504720cfc9"
+  integrity sha512-dPQDi0giAvRgF6vYOapo7fEdM+iwY9Ck3w4k1I15acgftWpFutJP/IQ5OojOBlXxmbjLqwJzuGzOuMs40JK54g==
 
-"@visual-framework/vf-profile@1.4.1", "@visual-framework/vf-profile@^1.4.1":
-  version "1.4.1"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-profile/-/vf-profile-1.4.1.tgz#cb93d1762211d8c97908023c64054f4c3bf68730"
-  integrity sha512-0C/4I0lFp6P8XfIZR+mhJR17p9tKC1lAQu38RWkqZgMFmIZn9BnDwc1jCIXOkuF2zlUtsIWnPZmjlOEbBS1iPQ==
+"@visual-framework/vf-profile@1.4.2", "@visual-framework/vf-profile@^1.4.2":
+  version "1.4.2"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-profile/-/vf-profile-1.4.2.tgz#35ac6b8a4a30cab902a5cf15a008f3d1f70c921b"
+  integrity sha512-VOPMbNZ/DcaJJ0s3PNChPvAXMILioszZSz83FQ0nP229Ezg5c1HeRVbw6lJbrrF8dDim8aN0hgdSc7S2Hohd0Q==
 
 "@visual-framework/vf-sass-compilation@^1.1.26":
   version "1.1.26"
@@ -2512,10 +2518,10 @@
     stylelint-scss "^6.11.1"
     vinyl-source-stream "^2.0.0"
 
-"@visual-framework/vf-sass-config@2.7.3":
-  version "2.7.3"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-sass-config/-/vf-sass-config-2.7.3.tgz#67d3aae60490e7402a7f5d66c53aed308cadaa79"
-  integrity sha512-+sSx4zPnnuLE2+yrrzM6WyVX6nqItggOaHc4qQD29U/24OFq2tCe/kZWRj6Jb4Yl5ZVaFZHXLqKNLpWFeSSkEw==
+"@visual-framework/vf-sass-config@2.7.4":
+  version "2.7.4"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-sass-config/-/vf-sass-config-2.7.4.tgz#0e68b7b1d498ca50ed65c21955d34e6cedf99dfc"
+  integrity sha512-fn0OnUgyx4ep23/FjqY8DdepBU2zbFqkV86uqyCGL7gFGU5qI19rqzC8YBIDoNxBsu5O8SH61KD7WXeoRB+poQ==
 
 "@visual-framework/vf-sass-utilities@1.0.1":
   version "1.0.1"
@@ -2552,15 +2558,15 @@
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-summary/-/vf-summary-1.6.2.tgz#4e5dd4799ae9ae257a8be22eba429abf04b56753"
   integrity sha512-P1W7lyLKbbPcdGYRhsgmMJDvCDLl8q03ahzmQmv5gPAxY+FKRe2B6RbToNGEJM4sWQAqa+Bsa8UpmtYs9g9aLg==
 
-"@visual-framework/vf-table@1.2.3":
-  version "1.2.3"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-table/-/vf-table-1.2.3.tgz#8ce14845487d877c8ff71c35864870e8bf8762e2"
-  integrity sha512-hh8oVFnDqTvV3D2lgQVbHGwJ7Qe1emh6RJqbjTusC/RsoGIzZBPRULXULGP8iyVPzfVSpDk6ShCaYyF47/U1yw==
+"@visual-framework/vf-table@1.2.4":
+  version "1.2.4"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-table/-/vf-table-1.2.4.tgz#8c222c00437467ddff9121324f8541f333901a00"
+  integrity sha512-I+TrpK0q0UGv/JjIMEtIXiNZ11MyB28B4leldEjCLOCkyHHrRw57ahMNwHIT+vtCBEETLAhstP25GYsztF8Eaw==
 
-"@visual-framework/vf-tabs@2.1.11":
-  version "2.1.11"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-tabs/-/vf-tabs-2.1.11.tgz#abccd3bcaadb1a29f3df2a320aa2c150fc0c9f6b"
-  integrity sha512-Ehdsyec+BpymzaxqDgnkANJh/IUkrsZ6xs0GBNVTmJUGr2IBkLd3Pi9subcvhKJlhMcj8A+OEWA5EDfXDo5Crg==
+"@visual-framework/vf-tabs@2.1.13":
+  version "2.1.13"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-tabs/-/vf-tabs-2.1.13.tgz#727a2ef44a409122f0d4fa01a9f3c001922eff32"
+  integrity sha512-b3Ysw4AHYvbVNuNI/5xOwYY53YHuDTTPGvEQJqBBOT55HyHv5aABineuUWZQy/X+vpml2pLmazj1l7soh01RPw==
 
 "@visual-framework/vf-text@1.1.1", "@visual-framework/vf-text@^1.1.1":
   version "1.1.1"
