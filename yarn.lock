@@ -2671,9 +2671,9 @@
   integrity sha512-KNosPxPItig4g1le0dThetC0+XE4DBPwXAf+32yhH8dy8Md5/hcRiRlYB3PgkoWt/Zzu4rVlCvwKSuUeE2LRfA==
 
 "@visual-framework/vf-back-to-top@^1.0.9":
-  version "1.0.9"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-back-to-top/-/vf-back-to-top-1.0.9.tgz#9deba36324dd8a8fdc3dc77644edf0e544f84221"
-  integrity sha512-6ahjoDW/Qd6D3bsmEi0L3Pd/XRqrM4jlJKUtfaldYu09PPIoIHFdIis3i4gLfvpfqEmjpWi2BJurrcDrYo3uiA==
+  version "1.0.11"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-back-to-top/-/vf-back-to-top-1.0.11.tgz#5cf56f4b7af87fab9f64ef8b617f41e5d58bc930"
+  integrity sha512-lVEnmBKCQtJlBuom0cm1oQkuDZcK5Fkb0WOckC2q5fubzKWK9ioSrbocLKm/Boa3vnuCc/VbYqGSoIudgFQk5A==
 
 "@visual-framework/vf-badge@^3.0.5":
   version "3.0.5"
