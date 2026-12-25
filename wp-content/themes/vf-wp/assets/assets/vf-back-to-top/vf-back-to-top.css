@@ -95,9 +95,9 @@
 /* stylelint-enable */
 /*!
  * Component: @visual-framework/vf-back-to-top
- * Version: 1.0.9
+ * Version: 1.0.11
  * Location: components/vf-core-components/vf-back-to-top
- * Build time: Thu, 24 Dec 2026 08:41:33 GMT
+ * Build time: Fri, 25 Dec 2026 06:40:02 GMT
  */
 .vf-back-to-top {
   display: inline;
@@ -105,6 +105,8 @@
 
 .vf-back-top--floating {
   position: fixed;
-  right: 5rem;
-  top: calc(100vh - 6rem);
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  right: 1rem;
+  top: auto;
+  z-index: 1300;
 }
