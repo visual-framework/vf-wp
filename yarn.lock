@@ -2684,10 +2684,10 @@
     "@visual-framework/vf-stack" "^3.0.1"
     "@visual-framework/vf-u-fullbleed" "^1.2.3"
 
-"@visual-framework/vf-banner@2.0.6":
-  version "2.0.6"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-banner/-/vf-banner-2.0.6.tgz#6d95650fba1103cf13d0ffe669a3746f9887fe5c"
-  integrity sha512-Sy6kFdd2wA1op7xm4Mjspc3D3ZsT1MebRP2EaGLjJFwlNcxY77AdVYCTeEVWKXTN4QXM+1in6GEPebpyWylE5g==
+"@visual-framework/vf-banner@2.0.7":
+  version "2.0.7"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-banner/-/vf-banner-2.0.7.tgz#d898e713e6fd527ebda2914afacc169185feeda6"
+  integrity sha512-3ALO70wORBNE38FSoqspDtOjXn+rkbM1Ttf1ZO2gSKGQJiJ5ymDOakzdVE5I51AC8LDCj55vK3xiDBuu6BezxA==
   dependencies:
     "@visual-framework/vf-box" "^2.4.0"
     "@visual-framework/vf-button" "3.0.2"
