@@ -2723,7 +2723,12 @@
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-button/-/vf-button-3.0.2.tgz#11bd9a65ee4909cc28d48531f7f2e0ef892c0578"
   integrity sha512-IULZ42+4avu9R9Gnf9bN+w46joPXa4ntzVzRzVgGg5Xuzd9RJKiDQTIjnTuOjsbChsWC0TtMYac5vgZSkCc3pA==
 
-"@visual-framework/vf-button@3.0.5", "@visual-framework/vf-button@^3.0.5":
+"@visual-framework/vf-button@3.0.6":
+  version "3.0.6"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-button/-/vf-button-3.0.6.tgz#18cee64edaba101a538ed3f69e202c0f49a26da5"
+  integrity sha512-/++zaksKylZLUoW78rJL/LGg9n5aikRQC++vfkJiEmQ82n9qCSwsPMDjmVJrIBE+9RCLKiRDyoZDgV6SH6UUgA==
+
+"@visual-framework/vf-button@^3.0.5":
   version "3.0.5"
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-button/-/vf-button-3.0.5.tgz#12577d7fff3b58d0ef05d3c230375d48cce78ca7"
   integrity sha512-kyL2RXeAMAh3gaS49IrZfMtKQPLnExeT8InsMFVYDDE2LXL6SBLiBdZJEZdTPpB6nqwXpgftblPJQ2FmTlZrpQ==
