@@ -2738,10 +2738,10 @@
   resolved "https://registry.yarnpkg.com/@visual-framework/vf-card-container/-/vf-card-container-3.2.4.tgz#ff992ea62dc90544668f2fc17e618d785eb30582"
   integrity sha512-uogSkxFeep6NTT0FRJ0iszf6/nMQxAbqyMfulJlJrELH/NwDEZ0kZ+6Vo8twY9ge92r17s8mQpEmhVJra1P7Lw==
 
-"@visual-framework/vf-card@2.7.3":
-  version "2.7.3"
-  resolved "https://registry.yarnpkg.com/@visual-framework/vf-card/-/vf-card-2.7.3.tgz#7ec97c5479613a331de3c640b71286e29e5782e0"
-  integrity sha512-cce8zK1xLXhZjyOrMXuOnigFE/88m3K1XIOadmb/zYDgw/ac84EiSlJUK2/iR+g0AV2X/lcA9GUoCJS70lymJw==
+"@visual-framework/vf-card@2.7.4":
+  version "2.7.4"
+  resolved "https://registry.yarnpkg.com/@visual-framework/vf-card/-/vf-card-2.7.4.tgz#d09cf5c51aa2c56aafc061e40ce8a05167a500c0"
+  integrity sha512-YjOUutyZ4ZO7pHwoz4/xD+5AXfieKZP5sO9lzl53ixvdjKUNCTB3gjUKGMcOj/ST9NQ0X+H3ElRr7X5U9o+Jhw==
 
 "@visual-framework/vf-chatbot-action-prompt@^1.0.0-beta.3":
   version "1.0.0-beta.3"
